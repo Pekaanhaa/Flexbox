@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+
+    <h1>O que você quer desaprender sobre o flexbox?</h1>
+    <style>
+    /* CSS Flexbox Base (pai) */
+   *{
+        flex-direction: row;
+        padding: 0;
+        margin: 0;
+    }
+    .container
+    {
+        display: flex;
+        background-color: rgb(255, 255, 255);
+    }
+    .container_2 {
+        display: flex;
+        background-color: white;
+        flex-direction: column reverse;
+    }
+    .container div
+    {
+        background-color: rgb(0, 0, 0);
+        margin: 10px;
+        padding: 20px;
+        font-size: 30px;
+        color: rgb(255, 255, 255);
+    }
+    </style>
+</head>
+<body>
+    <!-- Conrainer pai -->
+    <div class="container">  
+        <div>1- Desalinhamento</div>
+        <div>2- Desajuste</div>
+        <div>3- Despropriedades</div>
+        <div>4- DesFlexbox</div>
+    </div>
+
+</body>
+</html>
